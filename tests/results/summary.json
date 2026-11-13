@@ -1,0 +1,74 @@
+[
+  {
+    "site": "react-dev",
+    "url": "https://react.dev/learn",
+    "picked": "h1.mdx-heading \"Quick Start\" in .max-w-4xl",
+    "rightElement": true,
+    "noteKept": true,
+    "promptHasCode": true,
+    "promptHasNote": true,
+    "screenshot": true,
+    "savedToDownloads": true,
+    "requestsDuringUse": "n/a (page traffic)"
+  },
+  {
+    "site": "github",
+    "url": "https://github.com/microsoft/playwright",
+    "picked": "a.color-fg-default \"playwright\" in .mr-2",
+    "rightElement": true,
+    "noteKept": true,
+    "promptHasCode": true,
+    "promptHasNote": true,
+    "screenshot": true,
+    "savedToDownloads": true,
+    "requestsDuringUse": "n/a (page traffic)"
+  },
+  {
+    "site": "hackernews",
+    "url": "https://news.ycombinator.com/",
+    "picked": "a \"Hacker News\" in .hnname",
+    "rightElement": true,
+    "noteKept": true,
+    "promptHasCode": true,
+    "promptHasNote": true,
+    "screenshot": true,
+    "savedToDownloads": true,
+    "requestsDuringUse": "n/a (page traffic)"
+  },
+  {
+    "site": "mdn",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow",
+    "picked": "h1 \"overflow CSS property\" in .layout__header",
+    "rightElement": true,
+    "noteKept": true,
+    "promptHasCode": true,
+    "promptHasNote": true,
+    "screenshot": true,
+    "savedToDownloads": true,
+    "requestsDuringUse": "n/a (page traffic)"
+  },
+  {
+    "site": "bill-book",
+    "url": "https://bill-book-jade.vercel.app/",
+    "picked": "button.inline-flex \"Try with a sample shop\" in .flex",
+    "rightElement": true,
+    "noteKept": true,
+    "promptHasCode": true,
+    "promptHasNote": true,
+    "screenshot": true,
+    "savedToDownloads": true,
+    "requestsDuringUse": "n/a (page traffic)"
+  },
+  {
+    "site": "local-quiet-page",
+    "url": "http://localhost:4321/",
+    "picked": "button.buy \"Buy now today\" in .card",
+    "rightElement": true,
+    "noteKept": true,
+    "promptHasCode": true,
+    "promptHasNote": true,
+    "screenshot": true,
+    "savedToDownloads": true,
+    "requestsDuringUse": 0
+  }
+]
