@@ -1,12 +1,12 @@
 # Project 11: Circle to Fix. Report
 
-**What it is:** a Chrome extension (Manifest V3). Press Alt+Shift+C, circle a problem, type a note, and one click copies a prompt your coding agent can act on. The prompt includes the element's code, a unique selector, computed styles, automatic checks and a marked-up screenshot.
+**What it is:** a Chrome extension (Manifest V3). Press Ctrl+Shift+Y, circle a problem, type a note, and one click copies a prompt your coding agent can act on. The prompt includes the element's code, a unique selector, computed styles, automatic checks and a marked-up screenshot.
 
 ## What to build: all five done
 
 | Feature | How |
 |---|---|
-| A keyboard shortcut that starts drawing mode | `Alt+Shift+C` (changeable at `chrome://extensions/shortcuts`), or click the toolbar icon. |
+| A keyboard shortcut that starts drawing mode | `Ctrl+Shift+Y` (changeable at `chrome://extensions/shortcuts`), or click the toolbar icon. |
 | Draw a circle, box or arrow over any page | Freehand circle, box and arrow on a full-page layer. `C` / `B` / `A` switch tools, `Ctrl+Z` undoes, `Esc` closes. Several marks are numbered and go into one prompt. |
 | Find the page element under your drawing | It samples the circled area and scores each element by how well its box matches the drawing. Near-ties go to the smaller element, and a wrapper around a single link or button gives way to that link or button. An arrow picks what it points at. The element it found gets a dashed outline. |
 | Take a screenshot | The visible tab, with your marks and with the extension's own UI hidden. It is saved to `Downloads/circle-to-fix/`, its path goes in the prompt, and **Copy image** puts it on the clipboard. |
@@ -42,7 +42,7 @@ Using it on a phone-sized screen also caught a bug in the extension itself: its 
 
 ## Honest limits
 
-- **The shortcut was not tested automatically.** The tests start drawing the same way the toolbar button does, because a headless test can't press a browser-level shortcut. In a normal Chrome, Alt+Shift+C runs that same function.
+- **The shortcut was not tested automatically.** The tests start drawing the same way the toolbar button does, because a headless test can't press a browser-level shortcut. In a normal Chrome, Ctrl+Shift+Y runs that same function.
 - **Test-only access.** The test copy adds host access so it can start without a click. The real extension asks for no host access.
 - **Unreachable places.** It can't draw on Chrome's own pages (`chrome://`, the Web Store) or inside cross-origin iframes. Those are browser rules.
 - **Wikipedia.** It passed on Wikipedia too, in an early run, but Wikipedia then rate-limited the test machine, so the final run uses react.dev instead.

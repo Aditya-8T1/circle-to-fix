@@ -11,11 +11,13 @@ A Chrome extension: circle a problem on any web page and get a ready prompt for 
 3. Click **Load unpacked** and pick the `extension` folder.
 4. Optional: pin the icon from the puzzle-piece menu.
 
+If the shortcut does nothing (another app may own it), set your own at `chrome://extensions/shortcuts`. The toolbar icon always works.
+
 It works in any Chromium browser (Chrome, Edge, Brave, Arc).
 
 ## Use
 
-1. Press **Alt + Shift + C** (or click the icon) on any page.
+1. Press **Ctrl + Shift + Y (Cmd + Shift + Y on Mac)** (or click the icon) on any page.
 2. Circle the problem. **B** switches to a box, **A** to an arrow, **C** back to a circle. The element it found gets a dashed outline.
 3. Type what's wrong in the note box.
 4. Click **Copy prompt** (or press **Ctrl + Enter**) and paste it into Claude Code, Cursor or any chat.
@@ -65,7 +67,7 @@ The test log shows zero requests while it is used.
 
 ```
 extension/        the extension (load this folder)
-  manifest.json   permissions and the Alt+Shift+C shortcut
+  manifest.json   permissions and the Ctrl+Shift+Y shortcut
   background.js   starts drawing, takes the screenshot, saves it
   content.js      drawing layer, element finder, checks, prompt builder
   options.html/js settings and recent prompts
