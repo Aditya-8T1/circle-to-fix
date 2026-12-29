@@ -78,3 +78,9 @@ tests/
   real-bug/       before, after and both prompts
 REPORT.md         what was tested and the bug it fixed
 ```
+
+## Licence
+
+Copyright © 2026 Aditya Tomar. All rights reserved.
+
+This repository is public so the work can be viewed as part of my portfolio. It is not open source: please don't copy, reuse or resubmit it without my permission. Details are in [LICENSE](LICENSE). Third-party parts keep their own licences.
